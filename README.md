@@ -11,6 +11,10 @@ I love exploring the intersection of low-level systems, computer architecture, a
 [![Gmail](https://img.shields.io/static/v1?style=for-the-badge&color=brightgreen&message=Gmail&logo=Gmail)](mailto:majirouvik@gmail.com)
 [![Linked In](https://img.shields.io/badge/STATIC-LINKED_IN-blue?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAAdgAAAHYBTnsmCAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAE2SURBVDiNnZLPSkJBFMZ/M4qFRiUa1s1qoQv/EBUtwpYRLdwEQRC0Cd31AEW7VhW9g2/gIgiLNtUzRF6uQS2DTCiiULPutMhbVxDU+23O+Ri+38wcjmDvNIUpc0Cc3qSjRFY6DAMkECongZiDsKW4BITljtMxXvdX2JoPdwsQ0u42ZjSG+t2sJkJdP8FtN9snt2zOahxdPzgDRANegj4P2mAfc1qYdGyE89Izi1N+kqEBik/v7JwZvFQb7QELE8MsR4Nc3FWIBLysT4+xlhzFJX/HlJr04xKCTP7mL9Myg3YqVT4YP7jk8OoegKVIoOW8I6BglHl8q1EwygAEfZ7eAPUvE4Bas1rf6RrQSS0A65Zq45vPZl+3VaX+vSXBbsHEto09SknAcBgGlC5RIgPoDsJFpMj+AKX/WLXMzMUKAAAAAElFTkSuQmCC)](https://www.linkedin.com/in/rouvik-maji-b9a592199)
 
+# Donate me ✨️
+[<img width=180 alt="Static Badge" src="https://img.shields.io/badge/Donate%20me-black?style=for-the-badge&logo=Ko-fi&logoColor=a80015&logoSize=auto&labelColor=ffcfd5">](https://ko-fi.com/rouvikmaji)
+
+
 # About me:
 Hi, I'm Rouvik Maji — a passionate student and aspiring software engineer who loves building things from scratch and diving deep into how systems work.
 
